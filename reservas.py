@@ -2,6 +2,7 @@
 from datetime import datetime
 from entidades import Cliente
 from servicios import Servicio
+from excepciones import ReservaInvalidaError
 
 
 class Reserva:
@@ -18,7 +19,11 @@ class Reserva:
             raise TypeError("La reserva debe tener un servicio válido.")
 
         if not isinstance(duracion, (int, float)) or isinstance(duracion, bool) or duracion <= 0:
-            raise ValueError("La duración debe ser un número mayor que cero.")
+         raise ReservaInvalidaError(
+            "La duración de la reserva debe ser mayor que cero."
+            )
+
+        servicio.validar_disponibilidad()
 
         Reserva.contador += 1
 
@@ -50,9 +55,7 @@ class Reserva:
 
     def confirmar(self):
         if self.__estado != "Pendiente":
-            raise ValueError(
-                "Solo se pueden confirmar reservas pendientes."
-            )
+            raise ValueError("Solo se pueden confirmar reservas pendientes.")
 
         self.__estado = "Confirmada"
         return "Reserva confirmada correctamente."

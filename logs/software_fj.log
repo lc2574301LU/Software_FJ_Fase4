@@ -229,3 +229,145 @@ Traceback (most recent call last):
   File "c:\Users\a\Desktop\Software_FJ\reservas.py", line 62, in cancelar
     raise ValueError("La reserva ya está cancelada.")
 ValueError: La reserva ya está cancelada.
+2026-11-30 19:17:36,462 - INFO - Cliente registrado correctamente.
+2026-11-30 19:17:36,464 - INFO - Se crearon los tres servicios.
+2026-11-30 19:18:50,897 - INFO - Cliente registrado correctamente.
+2026-11-30 19:18:50,897 - INFO - Se crearon los tres servicios.
+2026-11-30 19:18:50,897 - INFO - Reserva creada correctamente.
+2026-11-30 19:18:50,898 - INFO - Reserva confirmada.
+2026-11-30 19:18:50,898 - ERROR - Intento de confirmar una reserva ya confirmada.
+Traceback (most recent call last):
+  File "c:\Users\a\Desktop\Software_FJ\main.py", line 94, in <module>
+    reserva1.confirmar()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "c:\Users\a\Desktop\Software_FJ\reservas.py", line 58, in confirmar
+    raise ValueError("Solo se pueden confirmar reservas pendientes.")
+ValueError: Solo se pueden confirmar reservas pendientes.
+2026-11-30 19:18:50,900 - ERROR - Registro rechazado por datos inválidos.
+Traceback (most recent call last):
+  File "c:\Users\a\Desktop\Software_FJ\main.py", line 104, in <module>
+    cliente2 = Cliente(
+        "Carlos",
+    ...<2 lines>...
+        "3001234567"
+    )
+  File "c:\Users\a\Desktop\Software_FJ\entidades.py", line 10, in __init__
+    self.documento = documento
+    ^^^^^^^^^^^^^^
+  File "c:\Users\a\Desktop\Software_FJ\entidades.py", line 32, in documento
+    raise ValueError("El documento debe contener solo números.")
+ValueError: El documento debe contener solo números.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\a\Desktop\Software_FJ\main.py", line 116, in <module>
+    raise ClienteInvalidoError(
+        "No se pudo registrar el cliente por datos incorrectos."
+    ) from error
+excepciones.ClienteInvalidoError: No se pudo registrar el cliente por datos incorrectos.
+2026-11-30 19:20:48,526 - INFO - Cliente registrado correctamente.
+2026-11-30 19:20:48,527 - INFO - Se crearon los tres servicios.
+2026-11-30 19:20:48,527 - INFO - Reserva creada correctamente.
+2026-11-30 19:20:48,528 - INFO - Reserva confirmada.
+2026-11-30 19:20:48,528 - ERROR - Intento de confirmar una reserva ya confirmada.
+Traceback (most recent call last):
+  File "c:\Users\a\Desktop\Software_FJ\main.py", line 94, in <module>
+    reserva1.confirmar()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "c:\Users\a\Desktop\Software_FJ\reservas.py", line 58, in confirmar
+    raise ValueError("Solo se pueden confirmar reservas pendientes.")
+ValueError: Solo se pueden confirmar reservas pendientes.
+2026-11-30 19:20:48,530 - ERROR - Registro rechazado por datos inválidos.
+Traceback (most recent call last):
+  File "c:\Users\a\Desktop\Software_FJ\main.py", line 104, in <module>
+    cliente2 = Cliente(
+        "Carlos",
+    ...<2 lines>...
+        "3001234567"
+    )
+  File "c:\Users\a\Desktop\Software_FJ\entidades.py", line 10, in __init__
+    self.documento = documento
+    ^^^^^^^^^^^^^^
+  File "c:\Users\a\Desktop\Software_FJ\entidades.py", line 32, in documento
+    raise ValueError("El documento debe contener solo números.")
+ValueError: El documento debe contener solo números.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\a\Desktop\Software_FJ\main.py", line 116, in <module>
+    raise ClienteInvalidoError(
+        "No se pudo registrar el cliente por datos incorrectos."
+    ) from error
+excepciones.ClienteInvalidoError: No se pudo registrar el cliente por datos incorrectos.
+2026-11-30 19:32:17,453 - INFO - Cliente registrado correctamente.
+2026-11-30 19:32:17,455 - INFO - Se crearon los tres servicios.
+2026-11-30 19:32:17,455 - INFO - Reserva creada correctamente.
+2026-11-30 19:32:17,456 - INFO - Reserva confirmada.
+2026-11-30 19:32:17,456 - ERROR - Intento de confirmar una reserva ya confirmada.
+Traceback (most recent call last):
+  File "c:\Users\a\Desktop\Software_FJ\main.py", line 94, in <module>
+    reserva1.confirmar()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "c:\Users\a\Desktop\Software_FJ\reservas.py", line 58, in confirmar
+    raise ValueError("Solo se pueden confirmar reservas pendientes.")
+ValueError: Solo se pueden confirmar reservas pendientes.
+2026-11-30 19:32:17,458 - ERROR - Registro rechazado por datos inválidos.
+Traceback (most recent call last):
+  File "c:\Users\a\Desktop\Software_FJ\main.py", line 104, in <module>
+    cliente2 = Cliente(
+        "Carlos",
+    ...<2 lines>...
+        "3001234567"
+    )
+  File "c:\Users\a\Desktop\Software_FJ\entidades.py", line 10, in __init__
+    self.documento = documento
+    ^^^^^^^^^^^^^^
+  File "c:\Users\a\Desktop\Software_FJ\entidades.py", line 32, in documento
+    raise ValueError("El documento debe contener solo números.")
+ValueError: El documento debe contener solo números.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\a\Desktop\Software_FJ\main.py", line 116, in <module>
+    raise ClienteInvalidoError(
+        "No se pudo registrar el cliente por datos incorrectos."
+    ) from error
+excepciones.ClienteInvalidoError: No se pudo registrar el cliente por datos incorrectos.
+2026-12-01 16:04:32,121 - INFO - Cliente registrado correctamente.
+2026-12-01 16:04:32,122 - INFO - Se crearon los tres servicios.
+2026-12-01 16:04:32,122 - INFO - Reserva creada correctamente.
+2026-12-01 16:04:32,123 - INFO - Reserva confirmada.
+2026-12-01 16:04:32,123 - ERROR - Intento de confirmar una reserva ya confirmada.
+Traceback (most recent call last):
+  File "c:\Users\a\Desktop\Software_FJ\main.py", line 94, in <module>
+    reserva1.confirmar()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "c:\Users\a\Desktop\Software_FJ\reservas.py", line 58, in confirmar
+    raise ValueError("Solo se pueden confirmar reservas pendientes.")
+ValueError: Solo se pueden confirmar reservas pendientes.
+2026-12-01 16:04:32,125 - ERROR - Registro rechazado por datos inválidos.
+Traceback (most recent call last):
+  File "c:\Users\a\Desktop\Software_FJ\main.py", line 104, in <module>
+    cliente2 = Cliente(
+        "Carlos",
+    ...<2 lines>...
+        "3001234567"
+    )
+  File "c:\Users\a\Desktop\Software_FJ\entidades.py", line 10, in __init__
+    self.documento = documento
+    ^^^^^^^^^^^^^^
+  File "c:\Users\a\Desktop\Software_FJ\entidades.py", line 32, in documento
+    raise ValueError("El documento debe contener solo números.")
+ValueError: El documento debe contener solo números.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\a\Desktop\Software_FJ\main.py", line 116, in <module>
+    raise ClienteInvalidoError(
+        "No se pudo registrar el cliente por datos incorrectos."
+    ) from error
+excepciones.ClienteInvalidoError: No se pudo registrar el cliente por datos incorrectos.

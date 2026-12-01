@@ -202,3 +202,19 @@ print(equipo.calcular_costo(2, descuento=10))
 
 print("Consultoría con impuesto del 19% y descuento del 5%:")
 print(consultoria.calcular_costo(2, impuesto=19, descuento=5))
+from excepciones import ServicioNoDisponibleError
+
+# Prueba de servicio no disponible
+consultoria.disponible = False
+
+try:
+    reserva5 = Reserva(cliente1, consultoria, 2)
+
+except ServicioNoDisponibleError as error:
+    print("\nSERVICIO NO DISPONIBLE:")
+    print(error)
+    registrar_error("Intento de reservar un servicio no disponible.")
+
+finally:
+    print("Finalizó la prueba de disponibilidad.")
+    

@@ -1,5 +1,6 @@
 
 from abc import ABC, abstractmethod
+from excepciones import ServicioNoDisponibleError
 
 
 class Servicio(ABC):
@@ -14,10 +15,17 @@ class Servicio(ABC):
 
         self.nombre = nombre
         self.descripcion = descripcion
+        self.disponible = True
+
+    def validar_disponibilidad(self):
+        if not self.disponible:
+            raise ServicioNoDisponibleError(
+                f"El servicio {self.nombre} no está disponible."
+            )
 
     def validar_calculo(self, duracion, impuesto, descuento):
         if not isinstance(duracion, (int, float)) or isinstance(duracion, bool) or duracion <= 0:
-            raise ValueError("La duración debe ser un número mayor que cero.")
+            raise ValueError("La duración debe ser mayor que cero.")
 
         if not isinstance(impuesto, (int, float)) or isinstance(impuesto, bool) or not 0 <= impuesto <= 100:
             raise ValueError("El impuesto debe estar entre 0 y 100.")
@@ -35,7 +43,6 @@ class Servicio(ABC):
     @abstractmethod
     def mostrar_detalle(self):
         pass
-
 
 class ReservaSala(Servicio):
 
