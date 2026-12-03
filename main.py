@@ -1,11 +1,12 @@
 
-from excepciones import ReservaInvalidaError
+from entidades import Cliente
 from servicios import ReservaSala, AlquilerEquipo, Consultoria
 from reservas import Reserva
 
 from excepciones import (
     ClienteInvalidoError,
     ReservaInvalidaError,
+    ServicioNoDisponibleError,
     registrar_evento,
     registrar_error,
     registrar_excepcion
@@ -24,7 +25,6 @@ try:
         "luisa@gmail.com",
         "3001234567"
     )
-
     print("\nCLIENTE REGISTRADO:")
     print(cliente1.mostrar_informacion())
     registrar_evento("Cliente registrado correctamente.")
@@ -200,7 +200,6 @@ print(equipo.calcular_costo(2, descuento=10))
 
 print("Consultoría con impuesto del 19% y descuento del 5%:")
 print(consultoria.calcular_costo(2, impuesto=19, descuento=5))
-from excepciones import ServicioNoDisponibleError
 
 # Prueba de servicio no disponible
 consultoria.disponible = False
