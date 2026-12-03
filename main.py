@@ -1,5 +1,5 @@
 
-from entidades import Cliente
+from excepciones import ReservaInvalidaError
 from servicios import ReservaSala, AlquilerEquipo, Consultoria
 from reservas import Reserva
 
@@ -126,10 +126,8 @@ except ValueError as error:
 try:
     reserva2 = Reserva(cliente1, equipo, 0)
 
-except ValueError as error:
-    print("\nRESERVA INVÁLIDA:")
-    print(error)
-    registrar_error("Intento de crear una reserva con duración cero.")
+except ReservaInvalidaError as e:
+    print(f"RESERVA INVÁLIDA: {e}")
 
 
 # PRUEBA 8: Cancelar la reserva
